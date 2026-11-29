@@ -130,6 +130,8 @@ Stanford CS25 Links
 - https://livecodebench.github.io/index.html
 - [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html)
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Replay model-generated explanations and diagrams alongside a maintainer-published visual teaching benchmark.
 ### Tools:
 - https://opentools.ai
 - https://deepwiki.com
