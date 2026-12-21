@@ -130,6 +130,8 @@ Stanford CS25 Links
 - https://livecodebench.github.io/index.html
 - [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html)
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A scripted tutor-agent behavior benchmark with code-based checks for confirmation, restricted actions and source quoting; mock runs need no API key.
 ### Tools:
 - https://opentools.ai
 - https://deepwiki.com
